@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<meta name="theme-color" content="#14151a" />
+<title>InkLeaf</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<canvas id="board"></canvas>
+
+<header id="hud">
+  <div class="brand">InkLeaf <span id="ver">0.1</span></div>
+  <div class="meta"><span id="stat">0 个对象</span><span id="zoom">100%</span></div>
+</header>
+
+<div id="topright">
+  <button class="icon" id="btnLayers" title="图层">▤</button>
+  <button class="icon" id="btnFit" title="适配画面">⛶</button>
+  <button class="icon" id="btnUndo" title="撤销">↶</button>
+  <button class="icon" id="btnRedo" title="重做">↷</button>
+  <button class="icon" id="btnSave" title="保存 SVG">⤓</button>
+  <button class="icon" id="btnOpen" title="打开 SVG">⤒</button>
+</div>
+
+<nav id="tools">
+  <button class="tool" data-tool="pencil" title="手绘"><span>✎</span><i>手绘</i></button>
+  <button class="tool" data-tool="pen" title="曲线（贝塞尔）"><span>∿</span><i>曲线</i></button>
+  <button class="tool" data-tool="hand" title="抓手（拖动画布）"><span>✥</span><i>抓手</i></button>
+  <button class="tool" data-tool="node" title="节点"><span>◇</span><i>节点</i></button>
+  <button class="tool" data-tool="select" title="选择"><span>⬚</span><i>选择</i></button>
+  <button class="tool" data-tool="rect" title="矩形"><span>▭</span><i>矩形</i></button>
+  <button class="tool" data-tool="ellipse" title="椭圆"><span>◯</span><i>椭圆</i></button>
+  <button class="tool" data-tool="eraser" title="橡皮"><span>⌫</span><i>橡皮</i></button>
+</nav>
+
+<aside id="panel">
+  <div class="row" id="colors"></div>
+  <div class="row">
+    <label>粗细</label>
+    <input id="width" type="range" min="1" max="24" step="0.5" value="3" />
+    <output id="widthOut">3</output>
+  </div>
+  <div class="row">
+    <label>填充</label>
+    <div class="seg" id="fillSeg">
+      <button class="segbtn on" data-fill="0">纯色</button>
+      <button class="segbtn" data-fill="1">线性</button>
+      <button class="segbtn" data-fill="2">径向</button>
+    </div>
+    <label class="switch"><input id="gradRev" type="checkbox" /><span></span>反向</label>
+  </div>
+  <div class="row">
+    <label class="switch"><input id="strokeOn" type="checkbox" /><span></span>描边</label>
+    <div class="seg" id="dashSeg">
+      <button class="segbtn on" data-dash="0">实线</button>
+      <button class="segbtn" data-dash="1">虚线</button>
+      <button class="segbtn" data-dash="2">点线</button>
+      <button class="segbtn" data-dash="3">点划</button>
+    </div>
+  </div>
+  <div class="row">
+    <button class="mini" id="btnCap">端点 圆</button>
+    <button class="mini" id="btnJoin">拐角 圆</button>
+    <button class="mini" id="btnStroke2Path">描边转路径</button>
+  </div>
+  <div class="row">
+    <label class="switch"><input id="fingerDraw" type="checkbox" checked /><span></span>手指也能画</label>
+  </div>
+  <div class="row">
+    <button id="btnDup" class="wide">再制一份</button>
+    <button id="btnRaise" class="wide">上移</button>
+    <button id="btnLower" class="wide">下移</button>
+  </div>
+  <div class="row">
+    <label class="switch"><input id="additive" type="checkbox" /><span></span>加选</label>
+    <button id="btnSelAll" class="mini">全选</button>
+    <span id="selCount" class="hint">已选 0</span>
+  </div>
+  <div class="row">
+    <button id="btnDelete" class="wide">删除选中</button>
+    <button id="btnPng" class="wide">导出 PNG</button>
+  </div>
+</aside>
+
+<section id="layers" aria-hidden="true">
+  <div class="lhead">
+    <span>图层</span>
+    <button id="btnAddLayer" class="mini">+ 新建</button>
+    <button id="btnCloseLayers" class="mini ghost">收起</button>
+  </div>
+  <ul id="layerList"></ul>
+  <p class="ltip">点行切换当前图层 · 眼睛控制显隐 · ✕ 删除整层</p>
+</section>
+
+<input id="fileInput" type="file" accept=".svg,image/svg+xml" hidden />
+
+<div id="toast"></div>
+
+<script type="module" src="./app.js"></script>
+</body>
+</html>

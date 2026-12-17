@@ -1,0 +1,8 @@
+[package]
+name = "ink-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+ink-geom = { path = "../ink-geom" }
+kurbo = "0.11"

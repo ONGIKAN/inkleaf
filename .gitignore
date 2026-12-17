@@ -1,0 +1,43 @@
+# ---------- Rust ----------
+/target/
+/src-tauri/target/
+**/*.rs.bk
+
+# ---------- Node ----------
+/node_modules/
+
+# ---------- wasm 构建产物（wasm-bindgen 生成） ----------
+/web/pkg/
+
+# ---------- Android / Gradle 构建产物 ----------
+# 保留 src-tauri/gen/android 的工程文本（Manifest、Gradle、图标、buildSrc），
+# 让仓库可直接 `tauri android build` 复现，只排除产物与本地环境文件。
+/src-tauri/gen/**/build/
+/src-tauri/gen/**/.gradle/
+/src-tauri/gen/**/.kotlin/
+/src-tauri/gen/**/.idea/
+/src-tauri/gen/**/.tauri/
+/src-tauri/gen/**/jniLibs/
+/src-tauri/gen/**/*.so
+/src-tauri/gen/**/local.properties
+/src-tauri/gen/**/keystore.properties
+**/.gradle/
+**/jniLibs/
+*.apk
+*.aab
+*.apks
+
+# ---------- 签名与密钥（严禁入库） ----------
+*.jks
+*.keystore
+*.p12
+*.pfx
+.env
+.env.*
+
+# ---------- 系统与临时 ----------
+.DS_Store
+Thumbs.db
+.sessions/
+*.log
+/tmp/

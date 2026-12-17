@@ -1,0 +1,8 @@
+[package]
+name = "ink-cmd"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+ink-core = { path = "../ink-core" }
+ink-geom = { path = "../ink-geom" }

@@ -1,0 +1,20 @@
+[workspace]
+resolver = "2"
+exclude = ["src-tauri"]
+members = [
+    "crates/ink-geom",
+    "crates/ink-core",
+    "crates/ink-cmd",
+    "crates/ink-io",
+    "crates/ink-wasm",
+]
+
+[workspace.package]
+version = "0.6.0"
+edition = "2021"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"

@@ -1,0 +1,15 @@
+[package]
+name = "ink-wasm"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+ink-core = { path = "../ink-core" }
+ink-geom = { path = "../ink-geom" }
+ink-cmd = { path = "../ink-cmd" }
+ink-io = { path = "../ink-io" }
+kurbo = "0.11"
+wasm-bindgen = "0.2"

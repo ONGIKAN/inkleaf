@@ -1,0 +1,10 @@
+[package]
+name = "ink-io"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+ink-core = { path = "../ink-core" }
+ink-geom = { path = "../ink-geom" }
+kurbo = "0.11"
+roxmltree = "0.20"
