@@ -1,5 +1,11 @@
 # InkLeaf 0.6 — Inkscape 思路的 Rust 矢量绘图器（安卓触屏/触控笔版）
 
+> 仓库：<https://github.com/ONGIKAN/inkleaf> ｜ 许可：Apache-2.0 ｜ 平台：Android arm64，优先适配 Xiaomi Pad 9 Pro Max
+>
+> ```bash
+> git clone https://github.com/ONGIKAN/inkleaf.git
+> ```
+
 第六个测试版：补上画矢量图最缺的两件事——**贝塞尔曲线/钢笔（A11）**和**画布平移抓手（B9）**。仍优先针对 Xiaomi Pad 9 Pro Max（13.3" / 3408×2272 / 3:2 / 144Hz）。核心（文档模型、几何、撤销、SVG 读写、工具状态机）全部是 Rust，UI 用 Tauri 2 承载，
 安卓端以 WebView 渲染画布（方案里的"阶段 A"），为后续换成 Skia 原生直绘（阶段 B）保留了边界。
 
