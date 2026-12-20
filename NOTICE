@@ -1,17 +1,8 @@
 InkLeaf
 Copyright 2026 ONGIKAN
 
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
+This product is licensed under the MIT + NO CLAUDE License (MITNC-1.0); see LICENSE.
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
 
 -------------------------------------------------------------------------------
 第三方组件
@@ -34,4 +25,4 @@ limitations under the License.
 
 InkLeaf 在功能语义与交互设计上参考了 Inkscape（GPL-2.0-or-later）这一成名
 开源矢量编辑器，但本仓库不包含、不链接、也不再分发 Inkscape 的任何源代码，
-全部实现为 Rust / TypeScript 独立编写。因此 InkLeaf 按 Apache-2.0 授权发布。
+全部实现为 Rust / TypeScript 独立编写。因此 InkLeaf 按 MITNC-1.0 授权发布。
