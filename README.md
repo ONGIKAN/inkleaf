@@ -1,6 +1,6 @@
 # InkLeaf 0.6 — Inkscape 思路的 Rust 矢量绘图器（安卓触屏/触控笔版）
 
-> 仓库：<https://github.com/ONGIKAN/inkleaf> ｜ 许可：Apache-2.0 ｜ 平台：Android arm64，优先适配 Xiaomi Pad 9 Pro Max
+> 仓库：<https://github.com/ONGIKAN/inkleaf> ｜ 许可：MITNC-1.0 ｜ 平台：Android arm64，优先适配 Xiaomi Pad 9 Pro Max
 >
 > ```bash
 > git clone https://github.com/ONGIKAN/inkleaf.git
@@ -203,8 +203,8 @@ SHA-256   9b3d6cb1d2299bb289b779f1b9bf6d9db9fb1eba2bb930948987043c9d8cf243
 5. 大文档性能：显示列表分块 + 视口裁剪，避免每帧全量 JSON。
 ## 8. 许可证
 
-本项目以 **Apache License 2.0** 开源，全文见仓库根目录的 [`LICENSE`](./LICENSE)，第三方声明见 [`NOTICE`](./NOTICE)。
+本项目以 **MIT + NO CLAUDE License (MITNC-1.0)** 开源，全文见仓库根目录的 [`LICENSE`](./LICENSE)，第三方声明见 [`NOTICE`](./NOTICE)。
 
-Apache 2.0 允许商用、修改、分发与专利授权，要求保留版权与许可声明、标注修改。注意它**不提供商标许可**，"InkLeaf" 名称与图标不在授权范围内。
+MITNC-1.0 基于 MIT 许可，允许个人与商业使用、修改与分发，要求保留版权与许可声明；它**不提供商标许可**，"InkLeaf" 名称与图标不在授权范围内，并排除 Anthropic 及其 Claude 系产品用于训练、评测等用途。
 
 Inkscape 本身是 GPL-2.0-or-later：本项目是**独立重写的 Rust/TypeScript 实现**，未复制、未链接 Inkscape 的 C++ 源代码，因此不继承其 GPL 传染性；仅在功能语义与交互习惯上参考其开源实现。
