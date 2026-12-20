@@ -10,7 +10,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "LicenseRef-MITNC-1.0",
   "dependencies": {
     "@tauri-apps/cli": "^2.13.0"
   },
